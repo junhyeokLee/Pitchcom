@@ -1,0 +1,24 @@
+name: pitchcom_demo
+description: PitchCom - USB CDC 간단 수신 데모 (Windows 대상)
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  hooks_riverpod: ^2.5.1
+  flutter_libserialport: ^0.3.0   # 데스크톱 직렬 통신 플러그인
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
