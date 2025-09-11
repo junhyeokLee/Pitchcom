@@ -10,9 +10,14 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  hooks_riverpod: ^2.5.1
-  flutter_libserialport: ^0.3.0   # 데스크톱 직렬 통신 플러그인
+  hooks_riverpod: ^2.6.1
   cupertino_icons: ^1.0.8
+  flutter_hooks: ^0.21.3+1
+  flutter_libserialport: ^0.6.0   # 데스크톱 직렬 통신
+  path_provider: ^2.1.5           # 로컬 폴더 경로
+  dio: ^5.9.0                   # 통신
+  intl: ^0.20.2                   # 날짜 포맷
+  connectivity_plus: ^6.1.5    # 네트워크 상태 확인
 
 dev_dependencies:
   flutter_test:
